@@ -1,19 +1,33 @@
+
 # Web-Based IT Help Desk Ticket Management System
 
-MSIT 5910 academic capstone project. **Design-stage work: no running application is represented.**
+## Project Overview
+This project is developed as part of the MSIT 5910 Capstone Project at the University of the People. It aims to design a centralized web-based system for submitting, tracking, prioritizing, and managing IT support requests.
 
-## Structure
-- `src/`: proposed configuration and data dictionary; not a deployed app
-- `docs/`: requirements and architecture notes
-- `design/`: proposed diagrams
-- `tests/`: proposed functional and authorization test cases
+## Project Objectives
+- Improve IT support request tracking.
+- Reduce ticket retrieval and processing time.
+- Improve data accuracy and usability.
+- Protect ticket information through role-based access control.
 
-## Branching
-- `main`: reviewed baseline documentation
-- `development`: ongoing design and test planning
+## Repository Structure
+- `src/`: Data dictionary and proposed application configuration.
+- `docs/`: System requirements and technical documentation.
+- `design/`: System architecture and data flow diagrams.
+- `tests/`: Planned functional and security test cases on the development branch.
 
-## Repository status
-This ZIP includes a real **local Git repository with commits and two branches**. It has **not** been published to GitHub, and it has no remote URL. Collaboration with another contributor is **not demonstrated** by local branch creation alone. Upload to a GitHub repository, push both branches, and verify access before submitting.
+## Branching Strategy
+- `main`: Stable project documentation and design baseline.
+- `development`: Ongoing design, development, and test planning.
 
-## Main requirements
-FR1 ticket creation; FR2 authentication; FR3 owner-only ticket access; FR4 admin updates; FR5 search; FR6 audit/resolution notes; FR7 negative access tests; FR8 backup/deletion.
+## Version Control
+Git and GitHub are used to maintain version history, track changes, organize project files, and support future collaboration through branches and descriptive commit messages.
+
+## Repository Status
+The repository is publicly hosted on GitHub. Both the main and development branches have been published and verified.
+
+Repository URL:
+https://github.com/shadiabusharia/IT-Help-Desk-Ticket-Management-System
+
+## Current Project Status
+The project is currently in the system design and planning stage. Requirements, architecture diagrams, data structures, and planned test cases have been documented. Application implementation and evaluation will follow in subsequent project stages.
