@@ -1,1 +1,34 @@
 
+# Platform Feasibility Assessment
+
+## Proposed Platform
+Google AppSheet
+
+## Data Source
+Google Sheets
+
+## Purpose
+Assess the suitability of AppSheet for developing
+a web-based IT help desk ticket management system.
+
+## Evaluation Criteria
+- Authentication
+- Record-level authorization
+- Role-based permissions
+- Ticket creation
+- Data validation
+- Data persistence
+- Licensing affordability
+
+## Test Results
+Pending actual test execution.
+
+## Licensing Assessment
+Pending verification.
+
+## Identified Limitations
+To be documented following testing.
+
+## Final Platform Decision
+Pending completion of feasibility checks.
+
