@@ -1,0 +1,49 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.1, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\Dell\HelpDesk-Unit5\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\Dell\HelpDesk-Unit5
+plugins: cov-7.1.0
+collecting ... collected 31 items
+
+tests/test_ticket_logic.py::test_valid_ticket PASSED                     [  3%]
+tests/test_ticket_logic.py::test_empty_email PASSED                      [  6%]
+tests/test_ticket_logic.py::test_empty_subject PASSED                    [  9%]
+tests/test_ticket_logic.py::test_empty_description PASSED                [ 12%]
+tests/test_ticket_logic.py::test_valid_categories[Hardware] PASSED       [ 16%]
+tests/test_ticket_logic.py::test_valid_categories[Software] PASSED       [ 19%]
+tests/test_ticket_logic.py::test_valid_categories[Account] PASSED        [ 22%]
+tests/test_ticket_logic.py::test_valid_categories[Network] PASSED        [ 25%]
+tests/test_ticket_logic.py::test_valid_categories[Printer] PASSED        [ 29%]
+tests/test_ticket_logic.py::test_valid_categories[Other] PASSED          [ 32%]
+tests/test_ticket_logic.py::test_invalid_category PASSED                 [ 35%]
+tests/test_ticket_logic.py::test_unique_ticket_ids PASSED                [ 38%]
+tests/test_ticket_logic.py::test_default_priority PASSED                 [ 41%]
+tests/test_ticket_logic.py::test_default_status PASSED                   [ 45%]
+tests/test_ticket_logic.py::test_creation_timestamp PASSED               [ 48%]
+tests/test_ticket_logic.py::test_employee_own_ticket PASSED              [ 51%]
+tests/test_ticket_logic.py::test_employee_other_ticket PASSED            [ 54%]
+tests/test_ticket_logic.py::test_admin_access PASSED                     [ 58%]
+tests/test_ticket_logic.py::test_anonymous_access PASSED                 [ 61%]
+tests/test_ticket_logic.py::test_unknown_role PASSED                     [ 64%]
+tests/test_ticket_logic.py::test_admin_priority_update PASSED            [ 67%]
+tests/test_ticket_logic.py::test_admin_status_update PASSED              [ 70%]
+tests/test_ticket_logic.py::test_employee_update_denied PASSED           [ 74%]
+tests/test_ticket_logic.py::test_anonymous_update_denied PASSED          [ 77%]
+tests/test_ticket_logic.py::test_invalid_status PASSED                   [ 80%]
+tests/test_ticket_logic.py::test_invalid_priority PASSED                 [ 83%]
+tests/test_ticket_logic.py::test_ownership_preserved PASSED              [ 87%]
+tests/test_ticket_logic.py::test_ticket_id_preserved PASSED              [ 90%]
+tests/test_ticket_logic.py::test_update_timestamp PASSED                 [ 93%]
+tests/test_ticket_logic.py::test_update_actor PASSED                     [ 96%]
+tests/test_ticket_logic.py::test_original_ticket_unchanged PASSED        [100%]
+
+=============================== tests coverage ================================
+_______________ coverage: platform win32, python 3.12.1-final-0 _______________
+
+Name                  Stmts   Miss Branch BrPart  Cover   Missing
+-----------------------------------------------------------------
+src\__init__.py           0      0      0      0   100%
+src\ticket_logic.py      32      0     16      0   100%
+-----------------------------------------------------------------
+TOTAL                    32      0     16      0   100%
+============================= 31 passed in 0.22s ==============================
