@@ -1,3 +1,4 @@
+```
 ============================= test session starts =============================
 platform win32 -- Python 3.12.1, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\Dell\HelpDesk-Unit5\.venv\Scripts\python.exe
 cachedir: .pytest_cache
@@ -47,7 +48,7 @@ src\ticket_logic.py      32      0     16      0   100%
 -----------------------------------------------------------------
 TOTAL                    32      0     16      0   100%
 ============================= 31 passed in 0.22s ==============================
-
+```
 
 ## Verified Local Test Execution
 
