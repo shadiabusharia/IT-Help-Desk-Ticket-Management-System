@@ -38,3 +38,21 @@ This directory contains the verified unit testing and code coverage evidence for
 ## Scope and Limitations
 
 The results demonstrate successful execution of the defined Python core logic unit tests. They do not independently establish complete AppSheet integration, production security, usability, or system-level reliability.
+## GitHub Release Publication
+
+The Unit 5 verified testing milestone was published as
+GitHub pre-release v0.3.1.
+
+- Release version: v0.3.1
+- Release commit: f82451b
+- Release status: Published (Pre-release)
+- Target branch: main
+
+[View GitHub Release v0.3.1](https://github.com/shadiabusharia/IT-Help-Desk-Ticket-Management-System/releases/tag/v0.3.1)
+
+### B06 - GitHub Release Publication Evidence
+
+![GitHub Release v0.3.1](B06_GitHub_Release_v0.3.1.webp)
+
+The screenshot was added after publication to document
+the successful release of the Unit 5 testing milestone.
