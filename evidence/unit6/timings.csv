@@ -1,0 +1,16 @@
+Task,Trial,First workflow,Sheets seconds,AppSheet seconds
+Create,1,Sheets,4.37,7.267
+Create,2,AppSheet,2.734,7.095
+Create,3,Sheets,2.518,6.867
+Create,4,AppSheet,4.721,6.849
+Create,5,Sheets,5.781,6.853
+Retrieve,1,AppSheet,0.106,0.616
+Retrieve,2,Sheets,0.088,0.591
+Retrieve,3,AppSheet,0.12,0.604
+Retrieve,4,Sheets,0.073,0.627
+Retrieve,5,AppSheet,0.12,0.602
+Update status,1,Sheets,1.128,7.288
+Update status,2,AppSheet,1.145,10.056
+Update status,3,Sheets,0.714,10.2
+Update status,4,AppSheet,1.118,10.067
+Update status,5,Sheets,0.722,12.838
