@@ -1,0 +1,679 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Shadi Abusharia - MSIT Capstone Project Portfolio">
+<title>Shadi Abusharia | IT Help Desk Portfolio</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+    line-height: 1.7;
+}
+
+header {
+    background: linear-gradient(135deg, #0f172a, #1e3a8a);
+    color: white;
+    padding: 75px 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: clamp(28px, 5vw, 46px);
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+header p {
+    color: #e2e8f0;
+}
+
+.subtitle {
+    letter-spacing: 2px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+nav {
+    background: #0f172a;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    display: inline-block;
+    color: white;
+    margin: 6px 12px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.container {
+    max-width: 1150px;
+    margin: auto;
+    padding: 30px 18px;
+}
+
+section {
+    background: white;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #0000000d;
+}
+
+h2 {
+    color: #0f172a;
+    border-bottom: 3px solid #2563eb;
+    padding-bottom: 10px;
+}
+
+h3 {
+    color: #1e3a8a;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #f8fafc;
+    padding: 22px;
+    border-radius: 8px;
+    border-left: 4px solid #2563eb;
+}
+
+.button {
+    display: inline-block;
+    background: #1d4ed8;
+    color: white;
+    padding: 12px 20px;
+    margin: 8px 4px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.button:hover {
+    background: #1e40af;
+}
+
+a:focus-visible {
+    outline: 3px solid #f59e0b;
+    outline-offset: 4px;
+}
+
+.tag {
+    display: inline-block;
+    background: #dbeafe;
+    color: #1e40af;
+    padding: 8px 16px;
+    margin: 5px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+.architecture {
+    text-align: center;
+    background: #f1f5f9;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.layer {
+    background: #1e3a8a;
+    color: white;
+    max-width: 550px;
+    margin: auto;
+    padding: 18px;
+    border-radius: 8px;
+}
+
+.arrow {
+    font-size: 26px;
+    color: #2563eb;
+    padding: 5px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+footer {
+    background: #0f172a;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+@media (max-width: 600px) {
+    section {
+        padding: 20px;
+    }
+
+    header {
+        padding: 45px 15px;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <p class="subtitle">
+        SHADI ABUSHARIA | PROFESSIONAL PORTFOLIO
+    </p>
+
+    <h1>IT Help Desk Ticket Management System</h1>
+
+    <p>
+        Cloud-Based IT Service Management Application
+    </p>
+
+    <p>
+        MSIT 5910 – Capstone Project<br>
+        University of the People
+    </p>
+
+    <a class="button"
+       href="https://github.com/shadiabusharia/IT-Help-Desk-Ticket-Management-System">
+       View GitHub Repository
+    </a>
+
+    <a class="button"
+       href="https://www.appsheet.com/start/3a0b0bcc-b282-4f2e-a83a-c19f555012f2">
+       Open Application
+    </a>
+</header>
+
+<nav aria-label="Main navigation">
+    <a href="#overview">Overview</a>
+    <a href="#features">Features</a>
+    <a href="#architecture">Architecture</a>
+    <a href="#testing">Testing</a>
+    <a href="#security">Security</a>
+    <a href="#deliverables">Deliverables</a>
+    <a href="#alignment">Academic Alignment</a>
+    <a href="#about">About</a>
+</nav>
+
+<main class="container">
+
+<section id="overview">
+
+    <h2>Project Overview</h2>
+
+    <p>
+        The IT Help Desk Ticket Management System
+        was developed as part of the Master of
+        Science in Information Technology capstone
+        project at the University of the People.
+    </p>
+
+    <p>
+        The project addresses the limitations of
+        traditional spreadsheet-based help desk
+        workflows by providing a centralized
+        application for submitting, tracking,
+        prioritizing, assigning, and resolving
+        IT support requests.
+    </p>
+
+    <h3>Project Objectives</h3>
+
+    <ul>
+        <li>Centralize IT support request management.</li>
+        <li>Improve ticket tracking and accountability.</li>
+        <li>Reduce ticket retrieval and processing time.</li>
+        <li>Improve data accuracy and usability.</li>
+        <li>Support secure role-based access.</li>
+        <li>Evaluate system functionality and performance.</li>
+    </ul>
+
+</section>
+
+<section id="features">
+
+    <h2>Core System Features</h2>
+
+    <div class="grid">
+
+        <article class="card">
+            <h3>Ticket Submission</h3>
+            <p>
+                Submit structured IT support requests
+                through a centralized application.
+            </p>
+        </article>
+
+        <article class="card">
+            <h3>Ticket Categorization</h3>
+            <p>
+                Organize support requests into
+                appropriate technical categories.
+            </p>
+        </article>
+
+        <article class="card">
+            <h3>Priority Management</h3>
+            <p>
+                Classify support requests according
+                to their assigned priority.
+            </p>
+        </article>
+
+        <article class="card">
+            <h3>Status Tracking</h3>
+            <p>
+                Monitor ticket progress throughout
+                the support request lifecycle.
+            </p>
+        </article>
+
+        <article class="card">
+            <h3>Role-Based Access</h3>
+            <p>
+                Support access permissions based
+                on user responsibilities.
+            </p>
+        </article>
+
+        <article class="card">
+            <h3>Administrative Management</h3>
+            <p>
+                Support ticket assignment,
+                monitoring, and administration.
+            </p>
+        </article>
+
+    </div>
+
+</section>
+
+<section id="architecture">
+
+    <h2>System Architecture</h2>
+
+    <p>
+        The system uses a cloud-based architecture
+        consisting of presentation, application,
+        and data management layers.
+    </p>
+
+    <div class="architecture">
+
+        <div class="layer">
+            <strong>Presentation Layer</strong><br>
+            AppSheet User Interface
+        </div>
+
+        <div class="arrow" aria-hidden="true">↕</div>
+
+        <div class="layer">
+            <strong>Application Layer</strong><br>
+            Workflow, Validation and Access Control
+        </div>
+
+        <div class="arrow" aria-hidden="true">↕</div>
+
+        <div class="layer">
+            <strong>Data Layer</strong><br>
+            Google Sheets Database Tables
+        </div>
+
+    </div>
+
+    <h3>Technologies Used</h3>
+
+    <span class="tag">AppSheet</span>
+    <span class="tag">Google Sheets</span>
+    <span class="tag">Python</span>
+    <span class="tag">Git</span>
+    <span class="tag">GitHub</span>
+    <span class="tag">GitHub Pages</span>
+    <span class="tag">HTML5</span>
+    <span class="tag">CSS3</span>
+
+    <p>
+        Python supports independent testing of
+        selected business logic and authorization
+        rules. Git and GitHub support version
+        control and technical documentation.
+    </p>
+
+    <a class="button"
+       href="https://github.com/shadiabusharia/IT-Help-Desk-Ticket-Management-System/tree/main/design">
+       View System Design
+    </a>
+
+</section>
+
+<section id="testing">
+
+    <h2>Testing and Performance Evaluation</h2>
+
+    <div class="grid">
+
+        <article class="card">
+            <h3>Unit Testing</h3>
+            <p>
+                Python-based testing of selected
+                business logic and validation rules.
+            </p>
+        </article>
+
+        <article class="card">
+            <h3>Integration Testing</h3>
+            <p>
+                Evaluation of interactions between
+                application components and data storage.
+            </p>
+        </article>
+
+        <article class="card">
+            <h3>System Testing</h3>
+            <p>
+                End-to-end evaluation of application
+                functionality and ticket workflows.
+            </p>
+        </article>
+
+        <article class="card">
+            <h3>Performance Evaluation</h3>
+            <p>
+                Assessment of application responsiveness
+                and ticket workflow efficiency.
+            </p>
+        </article>
+
+        <article class="card">
+            <h3>Security Testing</h3>
+            <p>
+                Verification of authorization rules
+                and access control behavior.
+            </p>
+        </article>
+
+        <article class="card">
+            <h3>Usability Inspection</h3>
+            <p>
+                Evaluation of interface consistency,
+                navigation, and user interaction.
+            </p>
+        </article>
+
+    </div>
+
+    <h3>Evaluation Limitations</h3>
+
+    <p>
+        The project was evaluated in a controlled
+        academic environment rather than a production
+        organization.
+    </p>
+
+    <p>
+        Formal participant-based System Usability
+        Scale (SUS) evaluation was not conducted
+        because participants could not be recruited.
+        Performance findings should be interpreted
+        within the scope of the academic testing
+        environment.
+    </p>
+
+    <a class="button"
+       href="https://github.com/shadiabusharia/IT-Help-Desk-Ticket-Management-System/tree/main/tests">
+       View Testing Files
+    </a>
+
+</section>
+
+<section id="security">
+
+    <h2>Security and Ethical Considerations</h2>
+
+    <ul>
+        <li>User authentication.</li>
+        <li>Role-based access control.</li>
+        <li>Input validation.</li>
+        <li>Data privacy considerations.</li>
+        <li>Data retention planning.</li>
+        <li>Responsible handling of ticket information.</li>
+    </ul>
+
+    <p>
+        The public portfolio is intended to present
+        academic and technical achievements without
+        exposing confidential information,
+        credentials, or personal user data.
+    </p>
+
+</section>
+
+<section id="deliverables">
+
+    <h2>Project Deliverables</h2>
+
+    <div class="grid">
+
+        <article class="card">
+            <h3>Application Prototype</h3>
+            <p>
+                Cloud-based IT Help Desk application
+                developed using AppSheet.
+            </p>
+            <a class="button"
+               href="https://www.appsheet.com/start/3a0b0bcc-b282-4f2e-a83a-c19f555012f2">
+               Open Prototype
+            </a>
+            <p>Authentication may be required.</p>
+        </article>
+
+        <article class="card">
+            <h3>System Design</h3>
+            <p>
+                Architecture diagrams and
+                data flow documentation.
+            </p>
+            <a class="button"
+               href="https://github.com/shadiabusharia/IT-Help-Desk-Ticket-Management-System/tree/main/design">
+               View Design
+            </a>
+        </article>
+
+        <article class="card">
+            <h3>Technical Documentation</h3>
+            <p>
+                Requirements, evaluation,
+                deployment and maintenance documentation.
+            </p>
+            <a class="button"
+               href="https://github.com/shadiabusharia/IT-Help-Desk-Ticket-Management-System/tree/main/docs">
+               View Documents
+            </a>
+        </article>
+
+        <article class="card">
+            <h3>Source Code</h3>
+            <p>
+                Business logic, configuration,
+                and supporting project files.
+            </p>
+            <a class="button"
+               href="https://github.com/shadiabusharia/IT-Help-Desk-Ticket-Management-System/tree/main/src">
+               View Source Code
+            </a>
+        </article>
+
+        <article class="card">
+            <h3>Testing Documentation</h3>
+            <p>
+                Testing scripts and supporting
+                validation activities.
+            </p>
+            <a class="button"
+               href="https://github.com/shadiabusharia/IT-Help-Desk-Ticket-Management-System/tree/main/tests">
+               View Tests
+            </a>
+        </article>
+
+        <article class="card">
+            <h3>Project Evidence</h3>
+            <p>
+                Supporting implementation,
+                testing and evaluation evidence.
+            </p>
+            <a class="button"
+               href="https://github.com/shadiabusharia/IT-Help-Desk-Ticket-Management-System/tree/main/evidence">
+               View Evidence
+            </a>
+        </article>
+
+    </div>
+
+</section>
+
+<section id="alignment">
+
+    <h2>Academic Alignment</h2>
+
+    <h3>Course Learning Competencies (CLOs)</h3>
+
+    <p>
+        The capstone project demonstrates the
+        practical application of competencies in:
+    </p>
+
+    <ul>
+        <li>Project planning and requirements analysis.</li>
+        <li>System architecture and design.</li>
+        <li>Application implementation.</li>
+        <li>Software testing and integration.</li>
+        <li>Performance evaluation.</li>
+        <li>Deployment and maintenance planning.</li>
+        <li>Technical documentation.</li>
+    </ul>
+
+    <h3>Program Learning Competencies (PLOs)</h3>
+
+    <p>
+        The project integrates broader competencies
+        developed throughout the MSIT program:
+    </p>
+
+    <ul>
+        <li>Information technology management.</li>
+        <li>Analytical problem-solving.</li>
+        <li>Application development.</li>
+        <li>Information security and ethical responsibility.</li>
+        <li>Project management.</li>
+        <li>Professional communication.</li>
+    </ul>
+
+    <h3>Professional Relevance</h3>
+
+    <p>
+        The project demonstrates the ability to
+        translate organizational requirements into
+        a functional technology solution while
+        applying structured software development,
+        testing, security, and documentation practices.
+    </p>
+
+</section>
+
+<section id="about">
+
+    <h2>About the Developer</h2>
+
+    <h3>Shadi Abusharia</h3>
+
+    <p>
+        Master of Science in Information Technology
+    </p>
+
+    <p>
+        University of the People
+    </p>
+
+    <p>
+        MSIT 5910 – Capstone Project
+    </p>
+
+    <h3>Technical Competencies</h3>
+
+    <span class="tag">IT Management</span>
+    <span class="tag">Project Management</span>
+    <span class="tag">Cloud Applications</span>
+    <span class="tag">Workflow Automation</span>
+    <span class="tag">Software Testing</span>
+    <span class="tag">Information Security</span>
+    <span class="tag">Version Control</span>
+    <span class="tag">Technical Documentation</span>
+
+    <p>
+        This portfolio presents the practical
+        application of information technology
+        knowledge through the development and
+        evaluation of an academic capstone project.
+    </p>
+
+    <a class="button"
+       href="https://github.com/shadiabusharia">
+       View GitHub Profile
+    </a>
+
+</section>
+
+</main>
+
+<footer>
+
+    <p>
+        Shadi Abusharia | MSIT Capstone Portfolio
+    </p>
+
+    <p>
+        IT Help Desk Ticket Management System
+    </p>
+
+    <p>
+        University of the People | 2026
+    </p>
+
+</footer>
+
+</body>
+</html>
